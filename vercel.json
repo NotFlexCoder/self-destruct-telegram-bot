@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rewrites": [{ "source": "/(.*)", "destination": "/api" }],
+  "functions": {
+    "api/index.js": {
+      "maxDuration": 60,
+      "includeFiles": "{command,lib,core}/**"
+    }
+  },
+  "crons": [{ "path": "/sweep", "schedule": "0 0 * * *" }]
+}
